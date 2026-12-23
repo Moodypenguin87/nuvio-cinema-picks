@@ -1,0 +1,30 @@
+{
+  "id": "com.ahmed.cinemapicks",
+  "version": "1.0.0",
+  "name": "Cinema Picks for Nuvio",
+  "description": "Hand-picked movie, series and anime catalogs. This addon does not provide streams or change the app interface.",
+  "types": [
+    "movie",
+    "series"
+  ],
+  "resources": [
+    "catalog"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "featured_movies",
+      "name": "Cinema Picks | Featured Movies"
+    },
+    {
+      "type": "series",
+      "id": "featured_series",
+      "name": "Cinema Picks | Series"
+    },
+    {
+      "type": "series",
+      "id": "anime_picks",
+      "name": "Cinema Picks | Anime"
+    }
+  ]
+}
